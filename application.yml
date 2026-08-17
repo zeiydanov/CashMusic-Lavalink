@@ -1,16 +1,32 @@
 server:
   port: 2333
+  address: 0.0.0.0
 
 lavalink:
+  plugins:
+    - dependency: "dev.lavalink.youtube:youtube-plugin:1.17.0"
+      snapshot: false
+
   server:
     password: "cashmusic123"
     sources:
       youtube: false
       bandcamp: true
       soundcloud: true
+      twitch: true
+      vimeo: true
+      nico: true
       http: true
       local: false
 
 plugins:
-  - dependency: "dev.lavalink.youtube:youtube-plugin:1.16.0"
-    repository: "https://maven.lavalink.dev/releases"
+  youtube:
+    enabled: true
+    allowSearch: true
+    allowDirectVideoIds: true
+    allowDirectPlaylistIds: true
+    clients:
+      - MUSIC
+      - ANDROID_VR
+      - WEB
+      - WEBEMBEDDED
