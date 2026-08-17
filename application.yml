@@ -20,6 +20,8 @@ lavalink:
       http: true
       local: false
 
+    youtubeSearchEnabled: true
+
 plugins:
   youtube:
     enabled: true
@@ -34,51 +36,3 @@ plugins:
       - WEB
       - MUSIC
       - WEBEMBEDDED
-
-    clientOptions:
-      WEB:
-        playback: true
-        playlistLoading: true
-        searching: true
-        videoLoading: true
-
-      MWEB:
-        playback: true
-        playlistLoading: true
-        searching: true
-        videoLoading: true
-
-      ANDROID_VR:
-        playback: true
-        playlistLoading: true
-        searching: true
-        videoLoading: true
-
-      ANDROID_MUSIC:
-        playback: true
-        playlistLoading: false
-        searching: true
-        videoLoading: true
-
-      MUSIC:
-        playback: false
-        playlistLoading: false
-        searching: true
-        videoLoading: false
-
-      WEBEMBEDDED:
-        playback: true
-        playlistLoading: false
-        searching: false
-        videoLoading: true
-
-metrics:
-  prometheus:
-    enabled: false
-
-sentry:
-  dsn: ""
-
-logging:
-  level:
-    root: INFO
