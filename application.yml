@@ -4,7 +4,6 @@ server:
 lavalink:
   server:
     password: "cashmusic123"
-
     sources:
       youtube: false
       bandcamp: true
@@ -15,9 +14,3 @@ lavalink:
 plugins:
   - dependency: "dev.lavalink.youtube:youtube-plugin:1.16.0"
     repository: "https://maven.lavalink.dev/releases"
-
-  youtube:
-    enabled: true
-    allowSearch: true
-    allowDirectVideoIds: true
-    allowDirectPlaylistIds: true
